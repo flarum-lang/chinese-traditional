@@ -2,6 +2,24 @@ CHANGELOG
 =========
 
 
+2.0.17 (2026-12-23)
+-------------------
+
+**Added support for new extensions**:
+
+* [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (50% complete)
+* [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (50% complete)
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (33% complete)
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
+* [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
+* [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (48% complete)
+* [`kbexit/referral`](https://linkrobins.com/Karl/flarum-referral.git) (28% complete)
+
+
+All changes: [2.0.16...2.0.17](https://github.com/flarum-lang/chinese-traditional/compare/2.0.16...2.0.17).
+
+
 2.0.16 (2026-12-12)
 -------------------
 
