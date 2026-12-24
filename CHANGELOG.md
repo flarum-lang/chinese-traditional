@@ -7,7 +7,7 @@ CHANGELOG
 
 **Added support for new extensions**:
 
-* [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (86% complete)
+* [`kbexit/birdseye`](https://linkrobins.com/KBExit/flarum-birdseye.git) (86% complete)
 
 
 All changes: [1.28.8...1.28.9](https://github.com/flarum-lang/chinese-traditional/compare/1.28.8...1.28.9).
