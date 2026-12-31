@@ -2,6 +2,18 @@ CHANGELOG
 =========
 
 
+2.0.18 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
+
+
+All changes: [2.0.17...2.0.18](https://github.com/flarum-lang/chinese-traditional/compare/2.0.17...2.0.18).
+
+
 2.0.17 (2026-12-23)
 -------------------
 
